@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=27&pause=1200&color=39D353&center=true&vCenter=true&width=760&lines=%24+whoami;Hi%2C+I%27m+Thalles+Soares;Software+Developer+%7C+Back-end;AI+Engineering+in+progress" alt="Animated introduction: Thalles Soares, Software Developer" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=27&pause=1200&color=39D353&center=true&vCenter=true&width=760&lines=%24+welcome;Hi%2C+I%27m+Thalles+Soares;Software+Developer+%7C+Back-end;AI+Engineering+in+progress" alt="Animated introduction: Thalles Soares, Software Developer" />
 
 **Software Developer · Back-end Development · AI Engineering (in progress)**
 
